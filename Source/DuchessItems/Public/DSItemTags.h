@@ -1,0 +1,25 @@
+﻿#pragma once
+
+#include "CoreMinimal.h"
+#include "NativeGameplayTags.h"
+
+namespace DSItemTags
+{
+	/** Item types **/
+	/* Entities */
+	DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemType_Entity)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemType_Entity_Enemy)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemType_Entity_Pickup)
+	
+	/** Item data types **/
+	/* UI */
+	DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_Label)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_ToolTip)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_Icon)
+	/*		*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_Icon_Brush)
+	/*		*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_Icon_SoftObject)
+	/*	*/DUCHESSITEMS_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(ItemDataType_UI_Rarity)
+}
+
+
